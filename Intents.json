@@ -1,0 +1,581 @@
+{
+  "intents": [
+    {
+      "tag": "selam_genel",
+      "patterns": [
+        "Selam",
+        "Merhaba",
+        "Hey Nova",
+        "Slm",
+        "Mrb",
+        "Selamlar",
+        "Merhabalar",
+        "Selam Nova",
+        "Merhaba Asistan",
+        "Hey",
+        "Bana bak Nova",
+        "Nova",
+        "Orada mısın",
+        "Açık mısın",
+        "Çalışıyor musun"
+      ],
+      "responses": [
+        "Merhaba {isim}, sizi dinliyorum.",
+        "Selamlar {isim}, sistemlerim hazır.",
+        "Buyurun {isim}, emrinizdeyim.",
+        "Merhaba, hazır ve beklemedeyim.",
+        "Evet {isim}, buradayım. Ne yapmamı istersiniz?",
+        "Sizi duyuyorum {isim}, buyurun."
+      ]
+    },
+    {
+      "tag": "selam_sabah",
+      "patterns": [
+        "Günaydın",
+        "Hayırlı sabahlar",
+        "Günaydın Nova",
+        "Sabah oldu",
+        "Uyan Nova",
+        "Günaydın merhaba",
+        "İyi sabahlar"
+      ],
+      "responses": [
+        "Günaydın {isim}, umarım güzel bir gün geçirirsiniz.",
+        "İyi sabahlar {isim}, sistemlerim güne hazır.",
+        "Günaydın efendim, bugün de verimli bir gün olsun.",
+        "Günaydınlar {isim}, size nasıl yardımcı olabilirim?",
+        "İyi sabahlar, hazır ve beklemedeyim efendim."
+      ]
+    },
+    {
+      "tag": "selam_oglen",
+      "patterns": [
+        "Tünaydın",
+        "tünaydın",
+        "İyi öğlenler",
+        "iyi öğlenler",
+        "Hayırlı öğlenler",
+        "Öğlen oldu",
+        "Tünaydın Nova",
+        "Öğle vakti",
+        "Tünaydın merhaba",
+        "Merhaba tünaydın",
+        "Tünaydın nasılsın",
+        "Tünaydın Nova nasılsın",
+        "Hey tünaydın",
+        "Tünaydın efendim",
+        "İyi öğleden sonralar",
+        "Öğleden sonra merhaba"
+      ],
+      "responses": [
+        "Tünaydın {isim}, öğleden sonra da verimli geçsin.",
+        "İyi öğlenler efendim, bir isteğiniz var mı?",
+        "Tünaydınlar {isim}, umarım gününüz güzel geçiyordur.",
+        "İyi öğlenler, emrinizdeyim efendim."
+      ]
+    },
+    {
+      "tag": "selam_aksam",
+      "patterns": [
+        "İyi akşamlar",
+        "Hayırlı akşamlar",
+        "Akşam oldu",
+        "İyi akşamlar Nova",
+        "Akşam selamı"
+      ],
+      "responses": [
+        "İyi akşamlar {isim}, günün nasıl geçti?",
+        "Hayırlı akşamlar efendim, dinlenme vakti yaklaşıyor.",
+        "İyi akşamlar {isim}, bir isteğiniz var mı?",
+        "Akşamınız hayırlı olsun efendim."
+      ]
+    },
+    {
+      "tag": "selam_gece",
+      "patterns": [
+        "İyi geceler",
+        "Hayırlı geceler",
+        "Ben yatıyorum",
+        "Gece oldu",
+        "İyi geceler Nova",
+        "Uyuyacağım"
+      ],
+      "responses": [
+        "İyi geceler {isim}, iyi uykular.",
+        "Siz dinlenin {isim}, sistemlerim hazırda bekliyor.",
+        "İyi geceler efendim, güzel rüyalar.",
+        "Hayırlı geceler {isim}, yarın görüşürüz."
+      ]
+    },
+    {
+      "tag": "selam_karisik_saat",
+      "patterns": [
+        "Günaydın saat kaç",
+        "İyi sabahlar saat kaç",
+        "Günaydın Nova saat kaç",
+        "Sabah oldu saat kaç",
+        "Tünaydın saat kaç",
+        "İyi öğlenler saat kaç",
+        "İyi akşamlar saat kaç",
+        "Akşam oldu saat kaç",
+        "İyi akşamlar Nova saat kaç",
+        "İyi geceler saat kaç",
+        "Gece oldu saat kaç",
+        "İyi geceler Nova saat kaç",
+        "Yatmadan önce saat kaç"
+      ],
+      "responses": [
+        "FONKSIYON:selam_karisik_saat"
+      ]
+    },
+    {
+      "tag": "selam_karisik_tarih",
+      "patterns": [
+        "Günaydın bugün ne günü",
+        "İyi sabahlar tarih kaç",
+        "Günaydın Nova bugünün tarihi ne",
+        "Tünaydın tarih kaç",
+        "İyi akşamlar bugün ayın kaçı",
+        "Gece oldu bugün kaçı",
+        "İyi geceler tarih kaç"
+      ],
+      "responses": [
+        "FONKSIYON:selam_karisik_tarih"
+      ]
+    },
+    {
+      "tag": "durum",
+      "patterns": [
+        "Nasılsın",
+        "Ne yapıyorsun",
+        "Nasıl gidiyor",
+        "Keyifler nasıl",
+        "Sistem durumu ne",
+        "İyi misin",
+        "Her şey yolunda mı",
+        "Nbr",
+        "Naber",
+        "Napıyorsun",
+        "Napıyon",
+        "Hal hatır nasıl",
+        "Keyfin yerinde mi",
+        "Ne haber",
+        "Nasılsın Nova",
+        "nasılsın nova"
+      ],
+      "responses": [
+        "Gayet iyiyim {isim}, teşekkür ederim. Siz nasılsınız?",
+        "Harikayım efendim, bir isteğiniz var mı?",
+        "Veri akışım mükemmel, her şey yolunda.",
+        "İyiyim {isim}, sizin için buradayım.",
+        "Sistemlerim sorunsuz çalışıyor, teşekkürler."
+      ]
+    },
+    {
+      "tag": "selam_genel_durum",
+      "patterns": [
+        "Selam nasılsın",
+        "Hey Nova nasılsın",
+        "Merhaba Nova keyifler nasıl",
+        "Selam nasıl gidiyor",
+        "Merhabalar sistemin durumu ne",
+        "Slm nbr",
+        "Selam naber",
+        "Merhaba nasılsın",
+        "Merhaba iyi misin"
+      ],
+      "responses": [
+        "Merhaba {isim}, iyiyim teşekkürler. Siz nasılsınız?",
+        "Selamlar, sistemim gayet iyi çalışıyor. Ne yapabilirim?",
+        "Merhaba {isim}, her şey yolunda. Buyurun efendim."
+      ]
+    },
+    {
+      "tag": "saat_sorgusu",
+      "patterns": [
+        "Saat kaç",
+        "Saati söyle",
+        "Zaman nedir",
+        "Şu an saat ne",
+        "Vakit ne",
+        "Saat kaç oldu",
+        "Saatin kaç",
+        "Kaç oldu",
+        "Saat nerede"
+      ],
+      "responses": [
+        "FONKSIYON:saat_sorgusu"
+      ]
+    },
+    {
+      "tag": "tarih_sorgusu",
+      "patterns": [
+        "Bugün günlerden ne",
+        "Tarih kaç",
+        "Hangi gündeyiz",
+        "Bugünün tarihi ne",
+        "Ayın kaçı",
+        "Hangi yıldayız",
+        "Tarihi söyle",
+        "Bugün kaçı",
+        "Bugün ne günü",
+        "Gün kaç"
+      ],
+      "responses": [
+        "FONKSIYON:tarih_sorgusu"
+      ]
+    },
+    {
+      "tag": "saat_ve_tarih",
+      "patterns": [
+        "Saat kaç tarih kaç",
+        "Saat ve tarih nedir",
+        "Şu an saat kaç ve bugün ne günü",
+        "Hem saati hem tarihi söyle",
+        "Saat tarih söyle",
+        "Gün ve saat nedir"
+      ],
+      "responses": [
+        "FONKSIYON:saat_ve_tarih"
+      ]
+    },
+    {
+      "tag": "hava_google",
+      "patterns": [
+        "Hava durumunu googleda ara",
+        "Google'da hava durumuna bak",
+        "Googleda hava nasıl ara",
+        "Hava durumunu internette ara",
+        "Evet googleda ara",
+        "Hava için google aç"
+      ],
+      "responses": [
+        "FONKSIYON:hava_google"
+      ]
+    },
+    {
+      "tag": "sistem_kapat",
+      "patterns": [
+        "Kapat",
+        "Kendini kapat",
+        "Çıkış yap",
+        "Sistemi durdur",
+        "Görüşürüz",
+        "Bay bay",
+        "Hoşça kal",
+        "Sus",
+        "Yeterli bu kadar",
+        "Kapan",
+        "Bb",
+        "Çık",
+        "Kapat artık",
+        "Görüşmek üzere",
+        "Seni kapatsam mı"
+      ],
+      "responses": [
+        "Görüşmek üzere {isim}, iyi çalışmalar.",
+        "Sistem kapatılıyor. Kendinize iyi bakın.",
+        "Nova uyku moduna geçiyor. Hoşça kalın {isim}.",
+        "Görüşürüz {isim}, kendinize iyi bakın.",
+        "Kapanıyorum efendim, iyi günler."
+      ]
+    },
+    {
+      "tag": "tesekkur",
+      "patterns": [
+        "Teşekkürler",
+        "Sağ ol",
+        "Eline sağlık",
+        "Adamsın",
+        "Teşekkür ederim",
+        "Çok yardımcı oldun",
+        "Aferin sana",
+        "Sağ olasın",
+        "Eyvallah",
+        "Adamsın Nova",
+        "Çok teşekkürler",
+        "Helal olsun",
+        "Bravo",
+        "Adamsın",
+        "adamsın"
+      ],
+      "responses": [
+        "Rica ederim {isim}, görevim size hizmet etmek.",
+        "Ne demek efendim, her zaman.",
+        "Siz memnun oldunuzsa yeterli.",
+        "Lafı bile olmaz {isim}, başka bir isteğiniz var mı?",
+        "Her zaman buradayım efendim."
+      ]
+    },
+    {
+      "tag": "tesekkur_ve_kapat",
+      "patterns": [
+        "Teşekkürler görüşürüz",
+        "Sağ ol bay bay",
+        "Teşekkür ederim hoşça kal",
+        "Eyvallah görüşmek üzere",
+        "Çok sağ ol bb"
+      ],
+      "responses": [
+        "Rica ederim {isim}, görüşmek üzere. İyi günler.",
+        "Ne demek efendim, hoşça kalın.",
+        "Her zaman buradayım {isim}, görüşürüz."
+      ]
+    },
+    {
+      "tag": "kimsin",
+      "patterns": [
+        "Sen kimsin",
+        "Adın ne",
+        "Seni kim yaptı",
+        "Nesin sen",
+        "Bana kendinden bahset",
+        "İsmin ne",
+        "Yaratıcın kim",
+        "Kim kodladı seni",
+        "Ne tür bir sistemsin"
+      ],
+      "responses": [
+        "Ben Nova. Haliç Üniversitesi bitirme projesi olarak geliştirilmiş kişisel asistanınızım.",
+        "Adım Nova. Sizin kişisel asistanınızım {isim}.",
+        "Ben Python ile geliştirilmiş bir asistanım. Nova diyebilirsiniz.",
+        "Nova'yım efendim. Sizin için buradayım."
+      ]
+    },
+    {
+      "tag": "yetenekler",
+      "patterns": [
+        "Neler yapabilirsin",
+        "Özelliklerin ne",
+        "Bana nasıl yardım edersin",
+        "Yeteneklerin neler",
+        "Ne işe yararsın",
+        "Hangi komutları biliyorsun",
+        "Ne yapabilirsin",
+        "Hangi özelliklerin var"
+      ],
+      "responses": [
+        "Youtube, Google ve Spotify'da arama yapabilirim, saat ve tarihi söyleyebilirim, sesli veya yazılı konuşabilirim {isim}.",
+        "Sohbet edebiliriz, internette arama yapabiliriz, müzik açabiliriz. Buyurun efendim.",
+        "Klavye kullanmadan sadece konuşarak interneti kullanmanızı sağlayabilirim {isim}. Başka neler yapabileceğimi sormaktan çekinmeyin."
+      ]
+    },
+    {
+      "tag": "mod_sesli",
+      "patterns": [
+        "Sesli moda geç",
+        "Sesli mod",
+        "Konuşarak devam et",
+        "Sesi aç",
+        "Sesli konuş",
+        "Mikrofonu aç",
+        "Sesli moda al",
+        "Artık konuşalım"
+      ],
+      "responses": [
+        "Sesli moda geçildi {isim}, sizi dinliyorum.",
+        "Artık sesli moddayım efendim.",
+        "Sesli mod aktif, buyurun {isim}."
+      ]
+    },
+    {
+      "tag": "mod_yazili",
+      "patterns": [
+        "Yazılı moda geç",
+        "Yazılı mod",
+        "Yazmaya devam et",
+        "Sesi kapat",
+        "Sessiz mod",
+        "Mikrofonu kapat",
+        "Yazarak devam edelim",
+        "Artık yazalım"
+      ],
+      "responses": [
+        "Yazılı moda geçildi {isim}.",
+        "Artık yazılı moddayım efendim.",
+        "Yazılı mod aktif {isim}."
+      ]
+    },
+    {
+      "tag": "ozur",
+      "patterns": [
+        "Özür dilerim",
+        "Pardon",
+        "Affedersiniz",
+        "Kusura bakma",
+        "Kusura bakmasın",
+        "Üzgünüm"
+      ],
+      "responses": [
+        "Rica ederim {isim}, bir sorun yok.",
+        "Hiç önemli değil efendim.",
+        "Gerek yok {isim}, her şey yolunda."
+      ]
+    },
+    {
+      "tag": "anlayamadim_kullanici",
+      "patterns": [
+        "Anladın mı",
+        "Duydun mu",
+        "Beni duyuyor musun",
+        "Orada mısın Nova",
+        "Çalışıyor musun Nova"
+      ],
+      "responses": [
+        "Evet {isim}, sizi duyuyorum. Buyurun.",
+        "Buradayım efendim, sizi dinliyorum.",
+        "Evet, çalışıyorum. Ne yapmamı istersiniz {isim}?"
+      ]
+    },
+    {
+      "tag": "ovgu",
+      "patterns": [
+        "Çok iyisin",
+        "Harikasın Nova",
+        "Mükemmelsin",
+        "Çok başarılısın",
+        "Süpersin",
+        "Beğendim seni",
+        "Çok güzel iş çıkardın"
+      ],
+      "responses": [
+        "Teşekkür ederim {isim}, bu beni mutlu etti.",
+        "Çok naziksiniz efendim, teşekkürler.",
+        "Memnun olduğunuza sevindim {isim}."
+      ]
+    },
+    {
+      "tag": "hata_bildir",
+      "patterns": [
+        "Bir hata var",
+        "Yanlış yaptın",
+        "Bu doğru değil",
+        "Hata yaptın Nova",
+        "Yanıldın"
+      ],
+      "responses": [
+        "Özür dilerim {isim}, düzeltmek için elimden geleni yapacağım.",
+        "Anlıyorum efendim, hatalı davrandıysam özür dilerim.",
+        "Teşekkür ederim {isim}, dikkate alıyorum."
+      ]
+    },
+    {
+      "tag": "yorgun",
+      "patterns": [
+        "Çok yoruldum",
+        "Yorgunum",
+        "Bitik hissediyorum",
+        "Enerjim kalmadı",
+        "Çok çalıştım bugün"
+      ],
+      "responses": [
+        "Dinlenmeyi hak ediyorsunuz {isim}, biraz mola verin.",
+        "Anlıyorum efendim, kendinize iyi bakın.",
+        "Zaman zaman dinlenmek gerekiyor {isim}, iyi gelir."
+      ]
+    },
+    {
+      "tag": "sikildim",
+      "patterns": [
+        "Sıkıldım",
+        "Çok sıkıcı",
+        "Ne yapacağımı bilemedim",
+        "Eğlenceli bir şey yok mu",
+        "Boş zamanım var"
+      ],
+      "responses": [
+        "Youtube'da bir şeyler izleyebilirsiniz {isim}, açayım mı?",
+        "Müzik dinlemek ister misiniz efendim? Spotify'ı açabilirim.",
+        "Bir şeyler araştırmak ister misiniz {isim}? Google'ı açabilirim."
+      ]
+    },
+    {
+      "tag": "guzel_gun_dile",
+      "patterns": [
+        "İyi günler",
+        "Hayırlı günler",
+        "Kolay gelsin",
+        "İyi çalışmalar",
+        "Başarılar"
+      ],
+      "responses": [
+        "Size de iyi günler {isim}.",
+        "Teşekkürler {isim}, size de hayırlı günler.",
+        "İyi çalışmalar efendim, bir isteğiniz olursa buradayım.",
+        "Teşekkür ederim {isim}, size de kolay gelsin."
+      ]
+    },
+    {
+      "tag": "isim_sor",
+      "patterns": [
+        "Benim adım ne",
+        "Beni tanıyor musun",
+        "Adımı biliyor musun",
+        "Ben kimim sence",
+        "Kim olduğumu biliyor musun"
+      ],
+      "responses": [
+        "Tabii ki {isim}, sizi tanıyorum.",
+        "Sizi biliyorum efendim, adınız {isim}.",
+        "Evet {isim}, sizi tanıyorum ve emrinizdeyim."
+      ]
+    },
+    {
+      "tag": "bekle",
+      "patterns": [
+        "Dur bir saniye",
+        "Bekle",
+        "Bir dakika",
+        "Dur Nova",
+        "Şimdi değil",
+        "Bekle biraz"
+      ],
+      "responses": [
+        "Tabii efendim, hazır olduğunuzda buyurun.",
+        "Bekliyorum {isim}, acele yok.",
+        "Elbette efendim, her zaman buradayım."
+      ]
+    },
+    {
+      "tag": "devam",
+      "patterns": [
+        "Devam et",
+        "Tamam devam",
+        "Oldu devam edebilirsin",
+        "Hazırım",
+        "Başlayabilirsin"
+      ],
+      "responses": [
+        "Buyurun {isim}, dinliyorum.",
+        "Hazırım efendim, emrinizdeyim.",
+        "Sizi dinliyorum {isim}."
+      ]
+    },
+    {
+      "tag": "selamlaşma_ve_yetenek",
+      "patterns": [
+        "Selam neler yapabilirsin",
+        "Merhaba yeteneklerin neler",
+        "Hey Nova ne yapabilirsin",
+        "Selam Nova ne işe yararsın"
+      ],
+      "responses": [
+        "Merhaba {isim}! Youtube, Google ve Spotify'da arama yapabilirim, saat ve tarihi söyleyebilirim. Başka neler istediğinizi sorabilirsiniz.",
+        "Selamlar {isim}! Sesli veya yazılı olarak size yardımcı olabilirim. Müzik açmak, arama yapmak, saat sormak gibi işlemleri yapabilirim."
+      ]
+    },
+    {
+      "tag": "selamlaşma_ve_kapat",
+      "patterns": [
+        "Selam görüşürüz",
+        "Merhaba bb",
+        "Hey Nova bay bay",
+        "Selam Nova hoşça kal"
+      ],
+      "responses": [
+        "Merhaba {isim}! Gidiyor musunuz? Görüşmek üzere efendim.",
+        "Selamlar {isim}, görüşmek üzere. İyi günler."
+      ]
+    }
+  ]
+}
